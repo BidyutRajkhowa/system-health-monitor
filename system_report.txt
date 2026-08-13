@@ -1,0 +1,25 @@
+================================
+   SYSTEM HEALTH MONITOR
+   Date: Thu Aug 13 08:36:27 UTC 2026
+================================
+
+--- CPU USAGE ---
+CPU Usage: 0.8%
+
+--- MEMORY USAGE ---
+Used: 440Mi / Total: 3.7Gi (Free: 3.1Gi)
+
+--- DISK SPACE ---
+Used: 1.6G / Total: 1007G (Available: 955G)
+
+--- TOP 5 PROCESSES ---
+USER PID %CPU% COMMAND
+bidyut 662 12.0% /bin/bash
+root 640 0.4% /usr/libexec/wsl-pro-service
+root 1 0.0% /sbin/init
+root 93 0.0% /usr/lib/systemd/systemd-udevd
+root 44 0.0% /usr/lib/systemd/systemd-journald
+
+================================
+   Report Complete!
+================================
